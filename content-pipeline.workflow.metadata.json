@@ -1,0 +1,9 @@
+{
+  "name": "content-pipeline",
+  "displayName": "Content Pipeline",
+  "description": "Capture a brief, generate a draft, and produce a publication review handoff.",
+  "author": "Phantasy Team",
+  "version": "1.0.0",
+  "category": "content",
+  "tags": ["content", "editorial", "chronicle", "publishing"]
+}

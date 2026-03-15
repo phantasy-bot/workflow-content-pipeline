@@ -1,0 +1,61 @@
+{
+  "id": "content-pipeline",
+  "name": "Content Pipeline",
+  "description": "Capture a brief, generate a draft, and produce a publication review handoff.",
+  "entryNodeId": "trigger-1",
+  "nodes": [
+    {
+      "id": "trigger-1",
+      "kind": "trigger",
+      "label": "Manual Start",
+      "config": {
+        "event": "manual"
+      }
+    },
+    {
+      "id": "brief-1",
+      "kind": "message",
+      "label": "Brief",
+      "config": {
+        "content": "Capture the goal, audience, distribution channel, CTA, and constraints for the piece."
+      }
+    },
+    {
+      "id": "draft-1",
+      "kind": "message",
+      "label": "Draft",
+      "config": {
+        "content": "Write the first draft using this brief: {{brief-1.content}}."
+      }
+    },
+    {
+      "id": "review-1",
+      "kind": "message",
+      "label": "Review",
+      "config": {
+        "content": "Review the draft for clarity, voice consistency, and launch readiness. Brief: {{brief-1.content}}. Draft: {{draft-1.content}}."
+      }
+    },
+    {
+      "id": "handoff-1",
+      "kind": "message",
+      "label": "Handoff",
+      "config": {
+        "content": "Prepare the final review packet for Chronicle or channel publishing. Review notes: {{review-1.content}}."
+      }
+    }
+  ],
+  "edges": [
+    { "from": "trigger-1", "to": "brief-1" },
+    { "from": "brief-1", "to": "draft-1" },
+    { "from": "draft-1", "to": "review-1" },
+    { "from": "review-1", "to": "handoff-1" }
+  ],
+  "metadata": {
+    "workspace": "automations",
+    "extensionKind": "automation",
+    "category": "content",
+    "audience": "flagship",
+    "template": "content-pipeline"
+  }
+}
