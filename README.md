@@ -2,6 +2,7 @@
 
 Capture a brief, generate a draft, and produce a publication review handoff.
 
+Package: `@phantasy/workflow-content-pipeline`
 Type: `workflow`
 Workspace: `site`
 Extension kind: `automation`
@@ -11,7 +12,7 @@ Phase: `source-extracted`
 ## Install
 
 ```bash
-git clone https://github.com/phantasy-bot/workflow-content-pipeline.git workflows/content-pipeline
+phantasy extensions install workflow content-pipeline
 ```
 
 ## Status

@@ -41,7 +41,7 @@
       "kind": "message",
       "label": "Handoff",
       "config": {
-        "content": "Prepare the final review packet for Chronicle or channel publishing. Review notes: {{review-1.content}}."
+        "content": "Prepare the final review packet for Content or channel publishing. Review notes: {{review-1.content}}."
       }
     }
   ],

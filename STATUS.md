@@ -14,6 +14,6 @@ This repo now receives a true source payload from the Phantasy monorepo. Keep re
 ## Install
 
 ```bash
-git clone https://github.com/phantasy-bot/workflow-content-pipeline.git workflows/content-pipeline
+phantasy extensions install workflow content-pipeline
 ```
 
