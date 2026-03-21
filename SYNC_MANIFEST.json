@@ -2,5 +2,6 @@
   "slug": "workflow-content-pipeline",
   "kind": "workflow",
   "repoUrl": "https://github.com/phantasy-bot/workflow-content-pipeline",
-  "phase": "source-extracted"
+  "phase": "source-extracted",
+  "packageName": "@phantasy/workflow-content-pipeline"
 }
